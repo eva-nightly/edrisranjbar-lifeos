@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/kanban/KanbanCardTile.vue::KanbanCardTile -->
 <script setup lang="ts">
 import {computed} from 'vue'
 import {labelTextColor,safeLabelColor,type KanbanBoard,type KanbanCard,type KanbanColumn} from './model'

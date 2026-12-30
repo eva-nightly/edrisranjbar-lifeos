@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/kanban/KanbanCardDates.vue::KanbanCardDates -->
 <script setup lang="ts">
 import { computed, reactive, ref } from 'vue'
 import type { KanbanCard } from './model'
@@ -83,7 +84,7 @@ defineExpose({open,close})
       <label for="datePickerReminder">{{ t('Set due date reminder') }}</label><select id="datePickerReminder" v-model="draft.reminder" :disabled="!draft.dueOn"><option v-for="[key,label] in [['none','None'],['0','At due time'],['5','5 minutes before'],['60','1 hour before'],['1440','1 day before']]" :key="key" :value="key">{{ t(label) }}</option></select>
       <p class="date-picker-help">{{ t('Reminders appear in Life OS while the Kanban board is open. Recurring cards move to the next date when marked complete.') }}</p>
       <p id="datePickerError" role="alert" :hidden="!error">{{ error }}</p>
-      <button type="button" id="saveCardDatesBtn" class="date-picker-save" :disabled="disabled||busy" @click="save(false)">{{ t('Save') }}</button><button type="button" id="removeCardDatesBtn" class="date-picker-remove" :disabled="disabled||busy" @click="save(true)">{{ t('Remove') }}</button>
+      <button data-eval-moment="evm-221sql2c7mm" type="button" id="saveCardDatesBtn" class="date-picker-save" :disabled="disabled||busy" @click="save(false)">{{ t('Save') }}</button><button type="button" id="removeCardDatesBtn" class="date-picker-remove" :disabled="disabled||busy" @click="save(true)">{{ t('Remove') }}</button>
     </div>
   </div>
 </template>

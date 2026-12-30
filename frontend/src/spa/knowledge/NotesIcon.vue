@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/knowledge/NotesIcon.vue::NotesIcon -->
 <script setup lang="ts">
 defineProps<{name:string}>()
 </script>

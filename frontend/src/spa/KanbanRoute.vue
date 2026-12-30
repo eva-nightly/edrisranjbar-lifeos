@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/KanbanRoute.vue::KanbanRoute -->
 <script setup lang="ts">
 import {computed,nextTick,onBeforeUnmount,onMounted,ref,shallowReactive,watch} from 'vue'
 import KanbanBoardEditor,{type BoardInput} from './KanbanBoardEditor.vue'
@@ -358,9 +359,9 @@ onBeforeUnmount(()=>{mounted.abort();window.clearInterval(reminderTimer);window.
                     @remove="confirmRemove(targetFor(entry))"/>
                 </div>
               </div>
-              <div v-if="lane.column" class="column-footer"><button class="add-card-btn" type="button" :aria-label="t('Add card to {value0}',{value0:laneTitle(lane.name)})" :disabled="pending" @click="startName('card',lane.id)"><span>{{ t('+ Add card') }}</span></button></div>
+              <div v-if="lane.column" class="column-footer"><button data-eval-moment="evm-1t78490l0ng" class="add-card-btn" type="button" :aria-label="t('Add card to {value0}',{value0:laneTitle(lane.name)})" :disabled="pending" @click="startName('card',lane.id)"><span>{{ t('+ Add card') }}</span></button></div>
             </div>
-            <div v-if="!allProjects&&board" class="add-column-card"><button class="add-column-btn" type="button" :aria-label="t('Add new column')" :disabled="pending" @click="startName('lane')"><span aria-hidden="true">＋</span><span>{{ t('Add Column') }}</span></button></div>
+            <div v-if="!allProjects&&board" class="add-column-card"><button data-eval-moment="evm-0ebxo3xylp7" class="add-column-btn" type="button" :aria-label="t('Add new column')" :disabled="pending" @click="startName('lane')"><span aria-hidden="true">＋</span><span>{{ t('Add Column') }}</span></button></div>
           </div>
         </main>
       </div>

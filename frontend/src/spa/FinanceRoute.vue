@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/FinanceRoute.vue::FinanceRoute -->
 <script setup lang="ts">
 import { nextTick, onBeforeUnmount, onMounted, provide, ref, shallowRef, watch } from 'vue'
 import '../../../public_html/assets/record-uuid.js'

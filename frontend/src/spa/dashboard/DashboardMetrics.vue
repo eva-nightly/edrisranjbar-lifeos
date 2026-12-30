@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/dashboard/DashboardMetrics.vue::DashboardMetrics -->
 <script setup lang="ts">
 import { computed,toRef } from 'vue'
 import DashboardGrowth from './DashboardGrowth.vue'

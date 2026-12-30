@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/GrowthReview.vue::GrowthReview -->
 <script setup lang="ts">
 import { computed, nextTick, ref } from 'vue'
 import GrowthIcon from './GrowthIcon.vue'
@@ -64,7 +65,7 @@ defineExpose({open,close,clearDraft})
 
 <template>
 <dialog ref="dialog" id="reviewDialog" aria-labelledby="reviewHeading" :aria-busy="busy" :style="{'--review-tone':dimensions[step-1]?.color || 'var(--accent)'}" @cancel="cancel">
-<form id="reviewForm" :data-lifeos-draft="count ? '' : undefined" :inert="busy" @submit.prevent="submit">
+<form data-eval-moment="evm-0mnkbct93ug" id="reviewForm" :data-lifeos-draft="count ? '' : undefined" :inert="busy" @submit.prevent="submit">
   <header class="review-modal-heading"><div><span class="eyebrow">{{ t('PAUSE · REFLECT · RESET') }}</span><h2 id="reviewHeading">{{ t('Life review') }}</h2></div><button type="button" class="review-close" data-close :aria-label="t('Close review and keep draft')" @click="$emit('close')">✕</button></header>
   <div class="review-modal-layout">
     <aside class="review-sidebar"><div class="review-sidebar-caption"><strong id="reviewPosition">{{ digits(String(step+1).padStart(2,'0')) }}</strong><span>{{ t('/ 08 steps') }}</span></div>

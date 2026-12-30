@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/GoalTaskList.vue::GoalTaskList -->
 <script setup>
 import { nextTick, ref } from 'vue'
 

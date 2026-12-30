@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/SettingsRoute.vue::SettingsRoute -->
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted } from 'vue'
 import SettingsView from './SettingsView.vue'

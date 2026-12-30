@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/DashboardWeather.vue::DashboardWeather -->
 <script setup lang="ts">
 import {computed,onBeforeUnmount,onMounted,ref,shallowRef,watch} from 'vue'
 import WeatherIllustration from './WeatherIllustration.vue'

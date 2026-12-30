@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/FinanceObligations.vue::FinanceObligations -->
 <script setup lang="ts">
 import {computed,nextTick,onBeforeUnmount,onMounted,reactive,ref,shallowRef,watch} from 'vue'
 import FinanceDueRow from './FinanceDueRow.vue'
@@ -362,7 +363,7 @@ defineExpose({openPayment,openPlan,refresh})
   </div></details>
 </section>
 
-<dialog ref="planDialog" id="obPlanDialog" class="ob-dialog" aria-labelledby="obPlanHeading" @cancel="cancelDialog"><form id="obPlanForm" :inert="mutating" @submit.prevent="submitNew">
+<dialog ref="planDialog" id="obPlanDialog" class="ob-dialog" aria-labelledby="obPlanHeading" @cancel="cancelDialog"><form data-eval-moment="evm-1oh4zg7n833" id="obPlanForm" :inert="mutating" @submit.prevent="submitNew">
   <header class="ob-dialog-head"><h2 id="obPlanHeading">{{ tr(planForm.direction==='credit'?'Money owed to me':'Money I owe') }}</h2><button type="button" class="ob-close" data-close :aria-label="tr('Close')" @click="close(planDialog)">✕</button></header>
   <div class="ob-choice" role="radiogroup" :aria-label="tr('Direction')"><label><input type="radio" name="direction" value="debt" v-model="planForm.direction"><span><b>{{ tr('I owe') }}</b><small>{{ tr('Money I need to pay') }}</small></span></label><label><input type="radio" name="direction" value="credit" v-model="planForm.direction"><span><b>{{ tr('Owed to me') }}</b><small>{{ tr('Money I should receive') }}</small></span></label></div>
   <div class="ob-tabs" role="radiogroup" :aria-label="tr('Schedule')"><label><input type="radio" name="schedule" value="once" v-model="planForm.schedule"><span>{{ tr('One-time') }}</span></label><label><input type="radio" name="schedule" value="recurring" v-model="planForm.schedule"><span>{{ tr('Recurring') }}</span></label></div>
@@ -383,7 +384,7 @@ defineExpose({openPayment,openPlan,refresh})
   <footer class="ob-dialog-actions"><button type="button" data-close class="btn-ghost" @click="close(planDialog)">{{ tr('Cancel') }}</button><button class="btn-primary" id="obSavePlan" :disabled="mutating">{{ tr('Save') }}</button></footer>
 </form></dialog>
 
-<dialog ref="editDialog" id="obEditDialog" class="ob-dialog" aria-labelledby="obEditHeading" @cancel="cancelDialog"><form id="obEditForm" :inert="mutating" @submit.prevent="submitEdit">
+<dialog ref="editDialog" id="obEditDialog" class="ob-dialog" aria-labelledby="obEditHeading" @cancel="cancelDialog"><form data-eval-moment="evm-25cbrdeaikb" id="obEditForm" :inert="mutating" @submit.prevent="submitEdit">
   <header class="ob-dialog-head"><h2 id="obEditHeading">{{ tr('Edit details') }}</h2><button type="button" class="ob-close" data-close :aria-label="tr('Close')" @click="close(editDialog)">✕</button></header>
   <label>{{ tr('Name') }}<input id="obEditTitle" required maxlength="180" dir="auto" v-model="editForm.title"></label><label><span id="obEditPartyLabel">{{ words(tr,editing?.direction||'debt').party }}</span><input id="obEditParty" maxlength="180" dir="auto" v-model="editForm.payee"></label><label>{{ tr('Notes') }}<textarea id="obEditNotes" rows="3" maxlength="3000" dir="auto" v-model="editForm.notes"></textarea></label>
   <div id="obEditAmountFields" :hidden="editing?.type!=='recurring'">
@@ -394,7 +395,7 @@ defineExpose({openPayment,openPlan,refresh})
   <footer class="ob-dialog-actions"><button type="button" data-close class="btn-ghost" @click="close(editDialog)">{{ tr('Cancel') }}</button><button class="btn-primary" id="obSaveEdit" :disabled="mutating">{{ tr('Save') }}</button></footer>
 </form></dialog>
 
-<dialog ref="payDialog" id="obPayDialog" class="ob-dialog" aria-labelledby="obPayHeading" @cancel="cancelDialog"><form id="obPayForm" :inert="mutating" @submit.prevent="submitPay">
+<dialog ref="payDialog" id="obPayDialog" class="ob-dialog" aria-labelledby="obPayHeading" @cancel="cancelDialog"><form data-eval-moment="evm-238r6z9bj93" id="obPayForm" :inert="mutating" @submit.prevent="submitPay">
   <header class="ob-dialog-head"><h2 id="obPayHeading">{{ words(tr,payment?.direction||'debt').record }}</h2><button type="button" class="ob-close" data-close :aria-label="tr('Close')" @click="close(payDialog)">✕</button></header>
   <div v-if="payment" class="ob-pay-summary" id="obPaySummary"><strong>{{ money(payment.amount) }} <small>{{ currency }}</small></strong><span dir="auto">{{ payment.title+(payment.payee?' · '+payment.payee:'') }}</span><span>{{ tr('Due {date}',{date:longDate(payment.date)}) }}</span></div>
   <div class="ob-fields"><label>{{ tr('Ledger period') }}<select id="obPayPeriod" required v-model="payForm.period" @change="resetPaymentOptions"><option v-for="period in Object.keys(rawPeriods)" :key="period" :value="period">{{ period }}</option></select></label><label>{{ tr('Date') }}<input id="obPayDate" type="date" required :max="today" v-model="payForm.date"></label></div>
@@ -405,7 +406,7 @@ defineExpose({openPayment,openPlan,refresh})
   <footer class="ob-dialog-actions"><button type="button" data-close class="btn-ghost" @click="close(payDialog)">{{ tr('Cancel') }}</button><button class="btn-primary" id="obSavePayment" :disabled="mutating">{{ tr(isCredit?'Mark received':'Confirm payment') }}</button></footer>
 </form></dialog>
 
-<dialog ref="actionDialog" id="obActionDialog" class="ob-dialog" aria-labelledby="obActionHeading" @cancel="cancelDialog"><form id="obActionForm" :inert="mutating" @submit.prevent="submitAction">
+<dialog ref="actionDialog" id="obActionDialog" class="ob-dialog" aria-labelledby="obActionHeading" @cancel="cancelDialog"><form data-eval-moment="evm-1kzmz4i1q0a" id="obActionForm" :inert="mutating" @submit.prevent="submitAction">
   <header class="ob-dialog-head"><h2 id="obActionHeading">{{ actionCopy.heading }}</h2><button type="button" class="ob-close" data-close :aria-label="tr('Close')" @click="close(actionDialog)">✕</button></header><p id="obActionCopy" class="ob-dialog-copy">{{ actionCopy.copy }}</p>
   <label id="obStopLabel" :hidden="action?.kind!=='cancel'">{{ tr('Stop from') }}<input id="obStopDate" type="date" :min="today" :required="action?.kind==='cancel'" :disabled="action?.kind!=='cancel'" v-model="actionForm.date"></label>
   <label id="obActionNoteLabel" :hidden="action?.kind!=='reject'&&action?.kind!=='restore'">{{ tr('Note') }}<textarea id="obActionNote" rows="2" maxlength="1000" dir="auto" :placeholder="tr('Optional')" v-model="actionForm.note"></textarea></label>

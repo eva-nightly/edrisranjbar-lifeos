@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/WorkspaceDueIcon.vue::WorkspaceDueIcon -->
 <script setup lang="ts">
 defineProps<{name:'bell'|'kanban'|'finance'|'goals'}>()
 </script>

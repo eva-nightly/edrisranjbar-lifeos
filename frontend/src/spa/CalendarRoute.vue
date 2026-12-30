@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/CalendarRoute.vue::CalendarRoute -->
 <script setup lang="ts">
 import { computed, onMounted, onBeforeUnmount, ref, watch } from 'vue'
 import CalendarEvent from './CalendarEvent.vue'

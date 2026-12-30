@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/WorkspaceNav.vue::WorkspaceNav -->
 <script setup lang="ts">
 import {computed,nextTick,onBeforeUnmount,onMounted,ref,watch} from 'vue'
 import {routeLabels,type RouteName} from './targets'

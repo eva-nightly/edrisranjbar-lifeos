@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/WeatherIllustration.vue::WeatherIllustration -->
 <script setup lang="ts">
 import {useId} from 'vue'
 withDefaults(defineProps<{code?:number;day?:boolean}>(),{day:true})

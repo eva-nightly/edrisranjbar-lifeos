@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/FinanceAnalysis.vue::FinanceAnalysis -->
 <script setup lang="ts">
 import { computed, ref, watch, onBeforeUnmount } from 'vue'
 import type { incomeTrend } from './finance-analysis'

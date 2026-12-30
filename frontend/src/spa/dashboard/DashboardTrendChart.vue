@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/dashboard/DashboardTrendChart.vue::DashboardTrendChart -->
 <script setup lang="ts">
 import { computed } from 'vue'
 import { smoothPath } from './dashboard-model'

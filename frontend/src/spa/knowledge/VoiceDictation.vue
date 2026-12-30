@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/knowledge/VoiceDictation.vue::VoiceDictation -->
 <script setup lang="ts">
 import { onBeforeUnmount, ref, watch } from 'vue'
 

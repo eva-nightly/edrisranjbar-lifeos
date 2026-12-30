@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/FocusRoute.vue::FocusRoute -->
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import FocusSoundtrack from './FocusSoundtrack.vue'
@@ -149,7 +150,7 @@ onBeforeUnmount(()=>{
     <aside>
       <FocusSoundtrack v-if="ready" :saved="data.soundtrack" :t="t" :number="number" @change="sound"/>
       <details class="panel settings"><summary>{{t('Timer settings')}}</summary>
-        <form ref="form" @submit.prevent="setDuration">
+        <form data-eval-moment="evm-02fjtqjyke5" ref="form" @submit.prevent="setDuration">
           <label v-for="mode in FOCUS_MODES" :key="mode">{{t(lengthNames[mode])}}<input :id="mode+'Length'" v-model="duration[mode]" type="number" min="1" :max="maximumLengths[mode]" required :disabled="!ready||conflict"/></label>
           <button id="saveSettings" type="submit" :disabled="!ready||conflict">{{t('Save durations')}}</button>
         </form>

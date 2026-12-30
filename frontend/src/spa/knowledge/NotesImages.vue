@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/knowledge/NotesImages.vue::NotesImages -->
 <script setup lang="ts">
 import { onMounted, onUnmounted, ref, shallowRef, watch } from 'vue'
 import { releasePointer, sceneCenter, type BoardMode } from './notes-geometry'

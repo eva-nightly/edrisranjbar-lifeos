@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/knowledge/NotesSticky.vue::NotesSticky -->
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from 'vue'
 import { COLORS, FONTS, snap, type Sticky, type Translator } from './notes-model'

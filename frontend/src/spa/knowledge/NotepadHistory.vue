@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/knowledge/NotepadHistory.vue::NotepadHistory -->
 <script setup lang="ts">
 import { nextTick, onBeforeUnmount, ref, watch } from 'vue'
 import type { Translate } from './notepad-model'

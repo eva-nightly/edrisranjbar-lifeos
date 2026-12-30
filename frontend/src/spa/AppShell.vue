@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/AppShell.vue::AppShell -->
 <script setup lang="ts">
 import {ref,shallowRef,onMounted,onBeforeUnmount,type Component} from 'vue'
 import { useRoute } from 'vue-router'

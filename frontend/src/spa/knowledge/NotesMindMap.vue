@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/knowledge/NotesMindMap.vue::NotesMindMap -->
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onUnmounted, ref, shallowRef, watch } from 'vue'
 import { releasePointer, sceneCenter, scenePoint, type BoardMode } from './notes-geometry'
@@ -217,7 +218,7 @@ watch(()=>props.canvas,(canvas,_old,onCleanup)=>{
       :data-ph="t('Idea…')" role="textbox" :aria-label="t('Idea…')" contenteditable="plaintext-only" v-text="initial"
       @keydown="e=>editingKey(e,node)" @blur="()=>{if(active)finishEdit()}"/>
     <span v-else class="mind-label" data-i18n-skip :data-ph="t('Idea…')">{{node.text}}</span>
-    <button type="button" class="mind-add" :title="t('Add child node')" :aria-label="t('Add child node')" @click.stop="grow('child',node)" @dblclick.stop>+</button>
+    <button data-eval-moment="evm-0zkzzzgbls8" type="button" class="mind-add" :title="t('Add child node')" :aria-label="t('Add child node')" @click.stop="grow('child',node)" @dblclick.stop>+</button>
   </div>
   <Teleport v-if="toolsHost" :to="toolsHost">
     <div class="map-panel" id="mapPanel" :hidden="mode!=='map'" role="group" :aria-label="t('Mind map tools')">

@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/WorkspaceDue.vue::WorkspaceDue -->
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, shallowRef } from 'vue'
 import WorkspaceDueIcon from './WorkspaceDueIcon.vue'

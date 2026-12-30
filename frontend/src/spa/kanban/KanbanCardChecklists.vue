@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/kanban/KanbanCardChecklists.vue::KanbanCardChecklists -->
 <script setup lang="ts">
 import { nextTick, ref } from 'vue'
 import type { KanbanChecklist } from './model'
@@ -94,7 +95,7 @@ defineExpose({open,close})
         <button type="button" class="checklist-open-add" :hidden="composer(list.id).open" @click="openComposer(list.id)">{{ t('Add an item') }}</button>
         <div class="checklist-item-composer" :hidden="!composer(list.id).open">
           <textarea v-model="composer(list.id).text" class="input" rows="2" maxlength="120" :aria-label="t('New item in {value0}',{value0:list.title})" :placeholder="t('Add an item…')" @keydown.enter.exact.prevent="addItem(list)" @keydown.esc.stop.prevent="closeComposer(list.id)" />
-          <div><button type="button" class="btn-primary" :disabled="disabled" @click="addItem(list)">{{ t('Add') }}</button><button type="button" class="btn-ghost" @click="closeComposer(list.id)">{{ t('Cancel') }}</button></div>
+          <div><button data-eval-moment="evm-1ktlugdahnn" type="button" class="btn-primary" :disabled="disabled" @click="addItem(list)">{{ t('Add') }}</button><button type="button" class="btn-ghost" @click="closeComposer(list.id)">{{ t('Cancel') }}</button></div>
         </div>
       </section>
     </div>
@@ -103,6 +104,6 @@ defineExpose({open,close})
     <header><h3 id="cardChecklistMenuTitle">{{ t('Add checklist') }}</h3><button type="button" id="closeCardChecklistMenu" :aria-label="t('Close Add checklist')" @click="close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header>
     <label class="field"><span>{{ t('Title') }}</span><input ref="titleInput" id="newChecklistTitle" class="input" maxlength="60" :value="title" autocomplete="off" @input="emit('update:title',($event.target as HTMLInputElement).value);invalid=false" @keydown.enter.prevent="createList" /></label>
     <p id="checklistTitleError" role="alert" :hidden="!invalid">{{ t('Enter a checklist title.') }}</p>
-    <button type="button" id="createChecklistBtn" class="date-picker-save" :disabled="disabled" @click="createList">{{ t('Add') }}</button>
+    <button data-eval-moment="evm-1qqui9tq4uf" type="button" id="createChecklistBtn" class="date-picker-save" :disabled="disabled" @click="createList">{{ t('Add') }}</button>
   </div>
 </template>
