@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/AiSettings.vue::AiSettings -->
 <script setup lang="ts">
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 import { aiConfig, loadAi, updateAi } from './workspace-ai'

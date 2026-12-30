@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/FinanceEditor.vue::FinanceEditor -->
 <script setup lang="ts">
 import { computed, nextTick, onMounted, ref } from 'vue'
 import FinanceIcon from './FinanceIcon.vue'
@@ -42,7 +43,7 @@ onMounted(async()=>{await nextTick(); node.value?.querySelector<HTMLElement>('[d
 </script>
 <template>
   <div id="modalOverlay" class="modal-overlay" ref="node" @click.self="close" @keydown.esc.stop.prevent="close">
-    <form class="modal-box" :class="{wide:draft.kind==='import'}" role="dialog" aria-labelledby="finance-modal-title" @submit.prevent="emit('save')">
+    <form data-eval-moment="evm-1v4h6taaeqf" class="modal-box" :class="{wide:draft.kind==='import'}" role="dialog" aria-labelledby="finance-modal-title" @submit.prevent="emit('save')">
       <div id="finance-modal-title" class="modal-title">{{ t(title) }}</div>
       <p v-if="copy" class="modal-copy">{{ t(copy) }}</p>
       <div v-if="draft.kind==='income'||draft.kind==='expense'||draft.kind==='category'||draft.kind==='period'" class="modal-fields">

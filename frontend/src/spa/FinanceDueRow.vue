@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/FinanceDueRow.vue::FinanceDueRow -->
 <script setup lang="ts">
 import {computed,ref} from 'vue'
 import {formatter,words,type Occurrence,type Translate,type ActionKind} from './finance-obligations'

@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/HabittifyRoute.vue::HabittifyRoute -->
 <script setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
 import css from '../../../public_html/habittify/static/style.css?raw'
@@ -251,7 +252,7 @@ onBeforeUnmount(() => { life.abort(); clearTimeout(toastTimer) })
     <main class="app">
       <header class="page-heading">
         <div><h1>{{ t('Habits') }}</h1></div>
-        <button id="gridAddHabit" class="primary-btn" type="button" :disabled="loading" @click="startAdd">
+        <button data-eval-moment="evm-1cisuann967" id="gridAddHabit" class="primary-btn" type="button" :disabled="loading" @click="startAdd">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
           <span>{{ t('New habit') }}</span>
         </button>
@@ -352,7 +353,7 @@ onBeforeUnmount(() => { life.abort(); clearTimeout(toastTimer) })
           </div>
           <details class="category-settings">
             <summary>{{ t('Manage categories') }} <span id="categoryCount">{{ t('{count} categories',{count:number(categories.length)}) }}</span></summary>
-            <form id="categoryAddForm" class="category-add-form" @submit.prevent="addGroup">
+            <form data-eval-moment="evm-025kenuz5ls" id="categoryAddForm" class="category-add-form" @submit.prevent="addGroup">
               <input id="categoryName" v-model="categoryName" class="input" maxlength="60" :placeholder="t('New category')" :aria-label="t('Category name')" required>
               <button class="ghost-btn" :disabled="busy.has('group:add')">{{ t('Add') }}</button>
             </form>
@@ -371,7 +372,7 @@ onBeforeUnmount(() => { life.abort(); clearTimeout(toastTimer) })
       </div>
     </main>
     <dialog id="addDialog" ref="addDialog" class="edit-dialog" @cancel.prevent="dialog = null">
-      <form id="addForm" class="edit-card" @submit.prevent="saveHabit()">
+      <form data-eval-moment="evm-01uvtt37vvc" id="addForm" class="edit-card" @submit.prevent="saveHabit()">
         <div class="edit-head"><div><span class="eyebrow">{{ t('MAKE IT EASY TO START') }}</span><h2>{{ t('A new small habit') }}</h2><p>{{ t('Choose something specific and repeatable.') }}</p></div><button id="closeAdd" class="icon-btn" type="button" :aria-label="t('Close')" @click="dialog = null">×</button></div>
         <label><span>{{ t('What will you do?') }}</span><input id="habitName" ref="addInput" v-model="addName" class="input" maxlength="80" :placeholder="t('Read one page after breakfast')" required autocomplete="off"></label>
         <label><span>{{ t('Category') }}</span><select id="habitCategory" v-model="addCategory" class="input"><option value="">{{ t('Uncategorized') }}</option><option v-for="group in categories" :key="group.id" :value="group.name">{{ group.name }}</option></select></label>
@@ -380,7 +381,7 @@ onBeforeUnmount(() => { life.abort(); clearTimeout(toastTimer) })
       </form>
     </dialog>
     <dialog id="editDialog" ref="editDialog" class="edit-dialog" @cancel.prevent="dialog = null">
-      <form id="editForm" class="edit-card" @submit.prevent="saveHabit(true)">
+      <form data-eval-moment="evm-1yobfvhadkr" id="editForm" class="edit-card" @submit.prevent="saveHabit(true)">
         <div class="edit-head"><div><h2>{{ t('Edit habit') }}</h2><p>{{ t('Keep your next step simple.') }}</p></div><button id="closeEdit" type="button" class="icon-btn" :aria-label="t('Close')" @click="dialog = null">×</button></div>
         <input id="editHabitId" type="hidden" :value="editId"><label><span>{{ t('Name') }}</span><input id="editHabitName" v-model="editName" class="input" maxlength="80" autocomplete="off"></label>
         <label><span>{{ t('Category') }}</span><select id="editHabitCategory" v-model="editCategory" class="input"><option value="">{{ t('Uncategorized') }}</option><option v-for="group in categories" :key="group.id" :value="group.name">{{ group.name }}</option></select></label>

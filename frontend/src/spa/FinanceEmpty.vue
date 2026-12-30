@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/FinanceEmpty.vue::FinanceEmpty -->
 <script setup lang="ts">
 import FinanceIcon from './FinanceIcon.vue'
 defineProps<{ glyph: string; title: string; hint: string }>()

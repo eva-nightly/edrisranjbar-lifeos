@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/KanbanBoardEditor.vue::KanbanBoardEditor -->
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from 'vue'
 

@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/kanban/KanbanCardEditor.vue::KanbanCardEditor -->
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
 import KanbanCardChecklists from './KanbanCardChecklists.vue'
@@ -327,7 +328,7 @@ async function selectFiles(event:Event) {
   <div :data-lifeos-draft="edited?'kanban-card':undefined">
     <template v-if="active && current">
       <dialog v-if="props.intent==='edit'" ref="dialog" class="card-modal trello-card" id="cardModal" aria-labelledby="cardModalTitle" @cancel.prevent="cancelEditor" @click.self="dismiss">
-        <form class="card-form" id="cardForm" @submit.prevent="saveDraft(true)">
+        <form data-eval-moment="evm-1ikxfxcqrlo" class="card-form" id="cardForm" @submit.prevent="saveDraft(true)">
           <h2 id="cardModalTitle" class="visually-hidden">{{ t('Card details') }}</h2>
           <header class="trello-topbar">
             <select id="cardList" v-model="draft.column" :aria-label="t('Card list')"><option v-for="list in current.board.columns" :key="list.id" :value="list.id">{{ list.name }}</option></select>

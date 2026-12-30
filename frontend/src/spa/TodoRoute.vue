@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/TodoRoute.vue::TodoRoute -->
 <script setup lang="ts">
 import { computed, nextTick, reactive, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import TodoHabits from './TodoHabits.vue'
@@ -368,7 +369,7 @@ onBeforeUnmount(()=>{disposed=true;lifetime.abort();clearTimeout(saveTimer);clea
         </div>
       </div>
       <div class="header-actions">
-        <span class="save-status" id="saveStatus" role="status" tabindex="0" :data-state="saveState" @click="dirty && save()" @keydown.enter="dirty && save()">{{saveLabel}}</span>
+        <span data-eval-moment="evm-1xwycam2ujh" class="save-status" id="saveStatus" role="status" tabindex="0" :data-state="saveState" @click="dirty && save()" @keydown.enter="dirty && save()">{{saveLabel}}</span>
         <label class="search-field">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <input id="searchInput" ref="searchInput" v-model="search" type="search" :placeholder="t('Search tasks')" :aria-label="t('Search tasks')" autocomplete="off">
@@ -432,7 +433,7 @@ onBeforeUnmount(()=>{disposed=true;lifetime.abort();clearTimeout(saveTimer);clea
           </div>
         </div>
 
-        <form class="quick-add" id="quickAdd" :hidden="data.view==='done'" @submit.prevent="addTask">
+        <form data-eval-moment="evm-0lwobooi0gb" class="quick-add" id="quickAdd" :hidden="data.view==='done'" @submit.prevent="addTask">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
           <label class="sr-only" for="quickTitle">{{t('New task')}}</label>
           <input id="quickTitle" v-model="quickTitle" ref="quickInput" maxlength="300" :placeholder="t('Add a task… press Enter to save')" autocomplete="off" dir="auto">
@@ -523,7 +524,7 @@ onBeforeUnmount(()=>{disposed=true;lifetime.abort();clearTimeout(saveTimer);clea
               <button type="button" class="icon-btn" data-remove-sub :aria-label="t('Remove subtask')" :title="t('Remove subtask')" @click="removeSubtask(sub)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
             </li>
           </ul>
-          <form class="subtask-add" id="subtaskAdd" @submit.prevent="addSubtask">
+          <form data-eval-moment="evm-01tm9yxnfli" class="subtask-add" id="subtaskAdd" @submit.prevent="addSubtask">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
             <label class="sr-only" for="subtaskTitle">{{t('New subtask')}}</label>
             <input id="subtaskTitle" v-model="subtaskTitle" ref="subtaskInput" maxlength="300" :placeholder="t('Add a subtask')" autocomplete="off" dir="auto">

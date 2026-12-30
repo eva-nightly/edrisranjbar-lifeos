@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/CalendarEvent.vue::CalendarEvent -->
 <script setup lang="ts">
 defineProps<{
   kind: 'day-task' | 'calendar-event' | 'schedule-task'

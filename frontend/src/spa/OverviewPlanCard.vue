@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/OverviewPlanCard.vue::OverviewPlanCard -->
 <script setup>
 defineProps({ item:{type:Object,required:true}, inbox:Boolean })
 defineEmits(['open'])

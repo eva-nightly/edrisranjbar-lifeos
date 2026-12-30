@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/GrowthIcon.vue::GrowthIcon -->
 <script setup lang="ts">
 import { computed } from 'vue'
 // @ts-expect-error Shared framework-neutral growth calculations and static icon catalog.

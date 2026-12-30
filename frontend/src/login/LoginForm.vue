@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/login/LoginForm.vue::LoginForm -->
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref } from 'vue'
 
@@ -22,7 +23,7 @@ onBeforeUnmount(() => window.removeEventListener('pageshow', resetSubmission))
 <template>
   <h1 class="text-center">Welcome</h1>
   <div v-if="error" class="error" role="alert">{{ error }}</div>
-  <form action="/login.php" method="post" :aria-busy="submitting ? 'true' : undefined" @submit="submit">
+  <form data-eval-moment="evm-0h6dwzmr6pb" action="/login.php" method="post" :aria-busy="submitting ? 'true' : undefined" @submit="submit">
     <input type="hidden" name="_token" :value="csrf">
     <input type="hidden" name="redirect" :value="redirect">
     <label for="username">Username</label>

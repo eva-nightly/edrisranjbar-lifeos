@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/NotesRoute.vue::NotesRoute -->
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
 import css from '../../../public_html/notes/static/style.css?raw'
@@ -282,7 +283,7 @@ onBeforeUnmount(() => {
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
             <input ref="search" class="search" id="searchInput" type="search" v-model="query" :placeholder="t('Search notes')" :aria-label="t('Search notes')"/><kbd>/</kbd>
           </label>
-          <button class="btn-primary" id="newNoteBtn" type="button" :title="t('Add a new sticky note (⌘N)')" :disabled="conflicted" @click="createNote">
+          <button data-eval-moment="evm-1iu8g4yb5yu" class="btn-primary" id="newNoteBtn" type="button" :title="t('Add a new sticky note (⌘N)')" :disabled="conflicted" @click="createNote">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>{{ t('New note') }}
           </button>
         </div>
@@ -323,7 +324,7 @@ onBeforeUnmount(() => {
             <span class="empty-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15.5 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5Z"/><path d="M15 3v6h6"/></svg></span>
             <strong>{{ t('Your canvas is empty') }}</strong>
             <span>{{ t('Capture a thought, a list or an idea. Notes support Markdown and can be linked together.') }}</span>
-            <button class="btn-primary" type="button" id="emptyNewNote" :disabled="conflicted" @click="createNote">{{ t('Create your first note') }}</button>
+            <button data-eval-moment="evm-257y3yhtu1v" class="btn-primary" type="button" id="emptyNewNote" :disabled="conflicted" @click="createNote">{{ t('Create your first note') }}</button>
           </div>
         </div>
       </main>

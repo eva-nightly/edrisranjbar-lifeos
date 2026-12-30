@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/GrowthRoute.vue::GrowthRoute -->
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, shallowRef, watch } from 'vue'
 import GrowthIcon from './GrowthIcon.vue'
@@ -243,7 +244,7 @@ onBeforeUnmount(()=>{lifetime.abort();dialogs?.dispose()})
   <details class="method"><summary>{{ t('How progress is calculated') }}</summary><p>{{ t('SMART progress averages measurable goals. Each goal combines its recorded measures (current ÷ target) and checklist completion, equally when both exist. Goals with no measurable progress show “No measures”. Habit consistency uses eligible daily opportunities over the last seven Tehran dates, including today. Archived goals and plans are excluded. These are activity indicators, not a rating of your life.') }}</p></details>
 </main>
 <dialog ref="planDialog" id="planDialog" aria-labelledby="planHeading" @cancel="savingPlan && $event.preventDefault()">
-  <form id="planForm" @submit.prevent="savePlan"><header class="section-head"><h2 id="planHeading">{{ t(editing?'Edit long-term goal':'New long-term goal') }}</h2><button type="button" data-close :aria-label="t('Close')" @click="closePlan">✕</button></header>
+  <form data-eval-moment="evm-01oiv4rfz95" id="planForm" @submit.prevent="savePlan"><header class="section-head"><h2 id="planHeading">{{ t(editing?'Edit long-term goal':'New long-term goal') }}</h2><button type="button" data-close :aria-label="t('Close')" @click="closePlan">✕</button></header>
     <label>{{ t('Life dimension') }}<select id="planDimension" v-model="planState.dimensionId"><option v-for="d in dimensions" :key="d.id" :value="d.id">{{ d.name }}</option></select></label>
     <label>{{ t('Title') }}<input ref="planInput" id="planTitle" v-model="planState.title" required maxlength="180" dir="auto" :placeholder="t('What do you want to build over the next few years?')"></label>
     <label>{{ t('Why this matters') }}<textarea id="planWhy" v-model="planState.why" rows="3" maxlength="3000" dir="auto"></textarea></label>

@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/FocusSoundtrack.vue::FocusSoundtrack -->
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
 import { normalizeSoundtrack, playlistIds, TRACKS, type AudioSettings } from './focus-model'

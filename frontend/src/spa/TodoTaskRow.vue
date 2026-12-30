@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/TodoTaskRow.vue::TodoTaskRow -->
 <script setup lang="ts">
 import { computed } from 'vue'
 import type { Task, TaskList } from './todo-model'

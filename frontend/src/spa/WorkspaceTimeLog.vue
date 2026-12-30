@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/WorkspaceTimeLog.vue::WorkspaceTimeLog -->
 <script setup lang="ts">
 import {computed,nextTick,onBeforeUnmount,onMounted,ref,shallowRef} from 'vue'
 // @ts-expect-error Framework-neutral duration aggregation also serves rollback.
@@ -177,7 +178,7 @@ onBeforeUnmount(()=>{life.abort();clearInterval(tick);dialog.value?.close()})
       <p class="log-notice" role="status">{{ error }}</p>
       <template v-if="form">
         <h3>{{ t(form.kind==='switch'?'Switch activity':'Edit activity') }}</h3>
-        <form class="log-form" @submit.prevent="submit">
+        <form data-eval-moment="evm-1nisyqb8wpg" class="log-form" @submit.prevent="submit">
           <label><span>{{ t('Activity name (optional)') }}</span><input ref="titleField" v-model="form.title" dir="auto" maxlength="120"/></label>
           <label><span>{{ t('Category') }}</span><select v-model="form.category"><option value="">{{ t('Uncategorized') }}</option><option v-for="group in state?.categories" :key="group.id" :value="group.id">{{ t(group.label) }}</option></select></label>
           <label v-if="tasks.length"><span>{{ t('Linked task (optional)') }}</span><select v-model="form.task" @change="!form.title.trim()&&(form.title=tasks.find(task=>task.id===form?.task)?.title||'')"><option value="">{{ t('No linked task') }}</option><option v-for="task in tasks" :key="task.id" :value="task.id">{{ task.title }}</option></select></label>

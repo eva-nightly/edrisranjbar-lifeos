@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/kanban/KanbanCardTransfer.vue::KanbanCardTransfer -->
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from 'vue'
 import type { KanbanBoard, KanbanCard, KanbanColumn } from './model'
@@ -47,7 +48,7 @@ async function submit() {
 </script>
 <template>
   <dialog ref="modal" class="move-card-modal" :id="mode==='goal'?'goalCardModal':'moveCardModal'" :aria-labelledby="mode==='goal'?'goalCardTitle':'moveCardTitle'" @cancel.prevent="cancel" @click.self="cancel">
-    <form :id="mode==='goal'?'goalCardForm':'moveCardForm'" @submit.prevent="submit">
+    <form data-eval-moment="evm-0weii0k7how" :id="mode==='goal'?'goalCardForm':'moveCardForm'" @submit.prevent="submit">
       <header><div><p class="move-card-kicker">{{ t('CARD ACTION') }}</p><h2 :id="mode==='goal'?'goalCardTitle':'moveCardTitle'">{{ title }}</h2></div><button type="button" :id="mode==='goal'?'closeGoalCard':'closeMoveCard'" :aria-label="t(mode==='goal'?'Close move to goal':'Close move card')" :disabled="saving" @click="cancel">×</button></header>
       <p :id="mode==='goal'?'goalCardSummary':'moveCardSummary'" class="move-card-summary" dir="auto">{{ card.title || t('Untitled card') }}</p>
       <template v-if="mode==='move'">

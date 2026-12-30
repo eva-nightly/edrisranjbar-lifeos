@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/TodoHabits.vue::TodoHabits -->
 <script setup lang="ts">
 import {computed,ref,onBeforeUnmount,onMounted,watch} from 'vue'
 import type {HabitOptions} from './todo-model'

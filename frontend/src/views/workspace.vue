@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/views/workspace.vue::Workspace -->
 <script setup lang="ts">
 import { activeRoute } from '../workspace-routing'
 defineProps<{focusScene?:Record<string,string>}>()

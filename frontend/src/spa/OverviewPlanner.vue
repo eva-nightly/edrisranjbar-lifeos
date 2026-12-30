@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/OverviewPlanner.vue::OverviewPlanner -->
 <script setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
 import { addDays } from '../../../public_html/assets/due-alerts-model.mjs'

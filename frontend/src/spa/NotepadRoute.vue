@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/NotepadRoute.vue::NotepadRoute -->
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import css from '../../../public_html/notepad/static/style.css?raw'
@@ -429,7 +430,7 @@ onBeforeUnmount(() => {
       <aside id="notesSidebar" class="notes-sidebar" :hidden="!sidebar" :aria-label="t('Saved notes')">
         <div class="notes-sidebar-heading">
           <h2>{{ t('Your notes') }}</h2>
-          <button type="button" class="new-note-btn" id="newNoteBtn" @click="createNote" :title="t('New note')" :aria-label="t('New note')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>{{ t('New') }}</span></button>
+          <button data-eval-moment="evm-0cpw95nswu8" type="button" class="new-note-btn" id="newNoteBtn" @click="createNote" :title="t('New note')" :aria-label="t('New note')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>{{ t('New') }}</span></button>
         </div>
         <label class="sr-only" for="noteSearch">{{ t('Search notes') }}</label><input type="search" id="noteSearch" v-model="query" class="note-search" :placeholder="t('Search notes')" autocomplete="off">
         <label class="sort-label" for="noteSort">{{ t('Sort by') }}</label>
@@ -492,7 +493,7 @@ onBeforeUnmount(() => {
           <span id="writingStats">{{ writingStats }}</span>
           <span class="status-dot" aria-hidden="true">·</span>
           <span id="cursorPosition">{{ cursor }}</span>
-          <button type="button" id="downloadNote" :title="t(format === 'html' ? 'Download this note as HTML' : 'Download this note as Markdown')" @click="exportNote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>{{ t(format === 'html' ? 'Export .html' : 'Export .md') }}</button>
+          <button data-eval-moment="evm-0rfi518j03w" type="button" id="downloadNote" :title="t(format === 'html' ? 'Download this note as HTML' : 'Download this note as Markdown')" @click="exportNote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>{{ t(format === 'html' ? 'Export .html' : 'Export .md') }}</button>
         </footer>
       </div>
     </section>

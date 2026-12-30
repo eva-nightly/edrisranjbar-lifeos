@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/DashboardGreeting.vue::DashboardGreeting -->
 <script setup lang="ts">
 import {computed,onBeforeUnmount,onMounted,ref} from 'vue'
 const browser=window as unknown as Window & {lifeOsDates:{timezone():string;calendar():string;clock():{time:string}};lifeOsI18n?:{t(key:string):string;date(date:Date,options:Intl.DateTimeFormatOptions):string}}

@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/FinanceCategoryPicker.vue::FinanceCategoryPicker -->
 <script setup lang="ts">
 import { computed, nextTick, ref } from 'vue'
 import FinanceIcon from './FinanceIcon.vue'

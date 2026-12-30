@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/FinanceView.vue::FinanceView -->
 <script setup lang="ts">
 import { computed, inject, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import FinanceIcon from './FinanceIcon.vue'
@@ -126,7 +127,7 @@ onBeforeUnmount(() => lifetime.abort())
             <button class="tool-btn" :disabled="!ready||saving" @click="ledger.run('openImportModal')" :title="t('Import Excel')" :aria-label="t('Import Excel')">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             </button>
-            <button class="tool-btn" :disabled="!ready||saving" @click="ledger.run('exportToExcel')" :title="t('Export Excel')" :aria-label="t('Export Excel')">
+            <button data-eval-moment="evm-2af4qwfl5qi" class="tool-btn" :disabled="!ready||saving" @click="ledger.run('exportToExcel')" :title="t('Export Excel')" :aria-label="t('Export Excel')">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
             </button>
             <button class="tool-btn" :disabled="!ready||saving" @click="ledger.run('printLedger')" :title="t('Print')" :aria-label="t('Print')">

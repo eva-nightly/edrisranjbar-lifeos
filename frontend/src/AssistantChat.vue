@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/AssistantChat.vue::AssistantChat -->
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
 import { ChatResponseError, type Chat, type Proposal, type Translate } from './chat-api'
@@ -229,7 +230,7 @@ async function decide(apply: boolean) {
         </label>
         <small>{{ t('Relevant workspace data may be sent to your configured AI provider. Secret notes and credentials are excluded.') }}</small>
       </div>
-      <form class="ac-form" :aria-busy="busy" @submit.prevent="submit(input.trim())">
+      <form data-eval-moment="evm-28udfay1f0z" class="ac-form" :aria-busy="busy" @submit.prevent="submit(input.trim())">
         <textarea ref="editor" v-model="input" class="ac-input" :disabled="blocked"
           :aria-label="t('Message LifeOS…')" :placeholder="t('Message LifeOS…')"
           dir="auto" rows="1" maxlength="2000" @keydown="enter"/>

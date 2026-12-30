@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/FinanceIcon.vue::FinanceIcon -->
 <script setup lang="ts">
 import { FINANCE_GLYPHS } from './finance-icons'
 withDefaults(defineProps<{ glyph: string; size?: number }>(), { size: 24 })

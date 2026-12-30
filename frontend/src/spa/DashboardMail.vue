@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/DashboardMail.vue::DashboardMail -->
 <script setup lang="ts">
 import {computed,onBeforeUnmount,onMounted,ref,shallowRef,watch} from 'vue'
 import {mailboxLink,summaryBlocks,type Digest,type Message} from './dashboard-mail-model'

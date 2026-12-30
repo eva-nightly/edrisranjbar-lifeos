@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/dashboard/DashboardIcon.vue::DashboardIcon -->
 <script setup lang="ts">
 defineProps<{name:string}>()
 </script>

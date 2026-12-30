@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/dashboard/DashboardGrowth.vue::DashboardGrowth -->
 <script setup lang="ts">
 import GrowthIcon from '../GrowthIcon.vue'
 import type { Translate } from '../knowledge/notepad-model'

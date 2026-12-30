@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/GoalsRoute.vue::GoalsRoute -->
 <script setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, shallowRef, watch } from 'vue'
 import { loadClassicScript } from './classic'
@@ -504,14 +505,14 @@ onBeforeUnmount(() => {
               </div>
             </div>
           </div>
-          <button id="addMeasureBtn" type="button" class="btn-ghost" :hidden="wizard.fields.gProgressSource === 'habit'" @click="addMeasure">{{ tr('＋ Add measure') }}</button>
+          <button data-eval-moment="evm-0qizirfi9bd" id="addMeasureBtn" type="button" class="btn-ghost" :hidden="wizard.fields.gProgressSource === 'habit'" @click="addMeasure">{{ tr('＋ Add measure') }}</button>
         </div>
         <div class="wizard-panel" data-panel="achievable" :hidden="wizard.step !== 2" :class="wizard.step === 2 && stepDirection">
           <p class="wizard-help" :hidden="wizard.fields.gProgressSource === 'habit'">{{ tr('Break the goal into small, doable tasks. Add at least one.') }}</p>
           <p id="habitPlanHelp" class="wizard-help" :hidden="wizard.fields.gProgressSource !== 'habit'">{{ tr('Your habit is your daily action. Record it in Habittify; progress updates automatically.') }}</p>
           <div class="task-editor" :hidden="wizard.fields.gProgressSource === 'habit'">
             <input id="taskTitle" ref="wizardTaskInput" v-model="taskTitle" class="input" maxlength="150" :placeholder="tr('First task — e.g., pick a race')" @keydown.enter.prevent.stop="addWizardTask">
-            <button id="addTaskBtn" type="button" class="btn-ghost" @click="addWizardTask">{{ tr('＋ Add') }}</button>
+            <button data-eval-moment="evm-02avtiggad4" id="addTaskBtn" type="button" class="btn-ghost" @click="addWizardTask">{{ tr('＋ Add') }}</button>
           </div>
           <GoalTaskList wizard :hidden="wizard.fields.gProgressSource === 'habit'" :tasks="wizard.tasks" @change="wizard.tasks = $event; queueDraft()" />
         </div>
@@ -576,7 +577,7 @@ onBeforeUnmount(() => {
         </section>
         <section id="detailTaskSection" class="tasks-section" :hidden="detailProgress.source === 'habit'">
           <h4>{{ tr('Tasks') }}</h4>
-          <form id="addTaskForm" class="add-task-row" @submit.prevent="addDetailTask">
+          <form data-eval-moment="evm-1ovgtyqlilq" id="addTaskForm" class="add-task-row" @submit.prevent="addDetailTask">
             <input id="newTaskInput" v-model="detailTaskTitle" class="input" maxlength="150" :placeholder="tr('Add a task…')" :aria-label="tr('Add a task…')" required>
             <button type="submit" class="btn-primary">{{ tr('＋ Add') }}</button>
           </form>

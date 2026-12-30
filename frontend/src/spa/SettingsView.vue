@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/SettingsView.vue::SettingsView -->
 <script setup lang="ts">
 import AiSettings from './AiSettings.vue'
 import { ref } from 'vue'
@@ -26,7 +27,7 @@ const { hasDraft, t, number, view, sections, travel, theme, preferences, waiting
       </section>
       <AiSettings v-if="active" :t="t" />
       <section class="settings-card" id="email" aria-labelledby="emailTitle"><header class="section-heading"><span class="section-number" aria-hidden="true">02</span><div><h2 id="emailTitle">Email summary</h2><p>Your recent inbox and a daily summary on the Overview.</p></div></header>
-        <form id="mailForm" autocomplete="off" novalidate @submit.prevent="saveMail">
+        <form data-eval-moment="evm-0ier7zhx15a" id="mailForm" autocomplete="off" novalidate @submit.prevent="saveMail">
           <h3 class="form-subhead">Mailbox</h3>
           <div class="form-grid"><div><label for="imapHost">IMAP server</label><input id="imapHost" v-model="mail.host" maxlength="253" required spellcheck="false" placeholder="imap.gmail.com"></div><div><label for="imapUser">Email address</label><input id="imapUser" v-model="mail.username" type="email" maxlength="255" required spellcheck="false"></div></div>
           <label for="imapPassword">App password <span class="optional" id="imapPasswordSaved" :hidden="!mailbox?.imap.hasPassword || mailbox.imap.host !== mail.host.trim().toLowerCase() || mailbox.imap.user !== mail.username.trim()">saved · leave blank to keep</span></label><input id="imapPassword" v-model="mail.password" type="password" maxlength="500" autocomplete="new-password">
@@ -42,7 +43,7 @@ const { hasDraft, t, number, view, sections, travel, theme, preferences, waiting
         </form>
       </section>
       <section class="settings-card" id="account" aria-labelledby="accountTitle"><header class="section-heading"><span class="section-number" aria-hidden="true">03</span><div><h2 id="accountTitle">My account</h2><p>Keep your sign-in details up to date.</p></div></header>
-        <form id="credentialsForm" @submit.prevent="saveCredentials"><label for="username">Username</label><input id="username" v-model="credentials.username" autocomplete="username" maxlength="190" required>
+        <form data-eval-moment="evm-0s4ycwaxb1c" id="credentialsForm" @submit.prevent="saveCredentials"><label for="username">Username</label><input id="username" v-model="credentials.username" autocomplete="username" maxlength="190" required>
           <div class="form-grid"><div><label for="newPassword">New password <span class="optional">optional</span></label><input id="newPassword" v-model="credentials.newPassword" type="password" autocomplete="new-password" minlength="12" maxlength="72"></div><div><label for="confirmPassword">Confirm new password</label><input id="confirmPassword" v-model="credentials.confirmPassword" type="password" autocomplete="new-password" maxlength="72"></div></div><p class="hint">Leave blank to keep your current password. New passwords need 12–72 bytes.</p>
           <div class="confirmation"><label for="currentPassword">Current password</label><input id="currentPassword" v-model="credentials.currentPassword" type="password" autocomplete="current-password" required><p class="hint">Confirm it is you before changing your sign-in details.</p></div>
           <div class="form-footer"><p class="status" id="message" :class="messages.account?.kind" role="status" aria-live="polite">{{ messages.account?.text }}</p><button class="primary" id="save" type="submit" :disabled="!account.available || account.saving">Save changes</button></div>
@@ -56,7 +57,7 @@ const { hasDraft, t, number, view, sections, travel, theme, preferences, waiting
     </div>
   </div>
 </main>
-<dialog id="userDialog" ref="dialog" aria-labelledby="userDialogTitle" @cancel="cancelUser" @close="resetUser"><form id="userForm" @submit.prevent="saveUser"><header class="dialog-heading"><div><p class="eyebrow">ACCOUNT MANAGEMENT</p><h2 id="userDialogTitle">{{ t(user.editing ? 'Manage account' : 'Add account') }}</h2></div><button class="close-button" id="closeUserDialog" @click="closeUser" type="button" aria-label="Close account editor">×</button></header><p class="hint" id="userDialogHint">{{ t(user.editing ? 'Leave the password blank to keep it. Deactivation preserves this user’s data.' : 'A new account starts with an empty private workspace.') }}</p>
+<dialog id="userDialog" ref="dialog" aria-labelledby="userDialogTitle" @cancel="cancelUser" @close="resetUser"><form data-eval-moment="evm-0yok0dk5cxr" id="userForm" @submit.prevent="saveUser"><header class="dialog-heading"><div><p class="eyebrow">ACCOUNT MANAGEMENT</p><h2 id="userDialogTitle">{{ t(user.editing ? 'Manage account' : 'Add account') }}</h2></div><button class="close-button" id="closeUserDialog" @click="closeUser" type="button" aria-label="Close account editor">×</button></header><p class="hint" id="userDialogHint">{{ t(user.editing ? 'Leave the password blank to keep it. Deactivation preserves this user’s data.' : 'A new account starts with an empty private workspace.') }}</p>
   <label for="userUsername">Username</label><input id="userUsername" v-model="user.username" autocomplete="off" maxlength="190" required>
   <div class="form-grid"><div><label for="userPassword">Password</label><input id="userPassword" v-model="user.password" :required="!user.editing" type="password" autocomplete="new-password" minlength="12" maxlength="72"></div><div><label for="userConfirmPassword">Confirm password</label><input id="userConfirmPassword" v-model="user.confirm" :required="!user.editing" type="password" autocomplete="new-password" maxlength="72"></div></div>
   <p class="hint">Only the owner can manage accounts. Each member has a private workspace.</p>

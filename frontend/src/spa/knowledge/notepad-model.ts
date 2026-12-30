@@ -48,6 +48,7 @@ export function noteSnippet(note: Note, t: Translate) {
 }
 
 export function htmlDocument(text:string) {
+  // @uxid frontend/src/spa/knowledge/notepad-model::policy
   const policy = "default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; img-src https: data:; font-src data:; form-action 'none'; base-uri 'none'"
   return '<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="' + policy + '"></head><body>' + text + '</body></html>'
 }

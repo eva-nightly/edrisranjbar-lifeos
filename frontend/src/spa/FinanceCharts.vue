@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/FinanceCharts.vue::FinanceCharts -->
 <script setup lang="ts">
 import { computed, ref } from 'vue'
 import FinanceIcon from './FinanceIcon.vue'

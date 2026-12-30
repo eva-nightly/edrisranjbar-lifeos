@@ -1,3 +1,4 @@
+<!-- @uxid frontend/src/spa/knowledge/NotesDrawings.vue::NotesDrawings -->
 <script setup lang="ts">
 import { onMounted, onUnmounted, ref, shallowRef, watch } from 'vue'
 import { releasePointer, scenePoint, strokePath, type BoardMode } from './notes-geometry'
